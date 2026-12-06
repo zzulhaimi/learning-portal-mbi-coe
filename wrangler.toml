@@ -11,7 +11,7 @@ run_worker_first = ["/api/*", "/auth/*", "/artikel", "/artikel/*", "/sitemap.xml
 
 # Bukan rahsia. Sistem ini tidak memerlukan sebarang rahsia (secret).
 [vars]
-GOOGLE_CLIENT_ID = ""             # TUKAR: Client ID daripada Google Cloud (berakhir .apps.googleusercontent.com)
+GOOGLE_CLIENT_ID = "109862039157-ctsnbs8pn0gkso8l3odn53e2sf2nep4q.apps.googleusercontent.com"             # TUKAR: Client ID daripada Google Cloud (berakhir .apps.googleusercontent.com)
 ADMIN_EMELS = "zzulhaimi@gmail.com"                  # TUKAR: emel Google pemilik (admin utama). Lebih seorang: pisahkan dengan koma
 SITE_URL = ""                     # Pilihan: alamat domain sendiri (contoh https://kelassaya.com). Kosong = alamat semasa
 
